@@ -1,75 +1,76 @@
-﻿using Font = Microsoft.Maui.Graphics.Font;
+﻿using Microsoft.Maui.Graphics;
+using Font = Microsoft.Maui.Graphics.Font;
 
 namespace Clock;
 
 public class ClockDrawable : IDrawable
 {
+    
     public void Draw(ICanvas canvas, RectF dirtyRect)
     {
+        int clockRadius = (int)(MathF.Min(dirtyRect.Height, dirtyRect.Width) * 0.25);
+        
         DateTime curTime = DateTime.Now;
-        var clockCenterPoint = new PointF(200, 200);
-        var clockRadius = 100;
+        var clockCenterPoint = new PointF(clockRadius * 2, clockRadius * 2);
 
         canvas.StrokeColor = Colors.Green;
-        canvas.StrokeSize = 6;
+        canvas.StrokeSize = (int) (clockRadius * 0.06);
 
-        canvas.DrawCircle(clockCenterPoint, clockRadius+40);
+        canvas.DrawCircle(clockCenterPoint, clockRadius+(0.4 * clockRadius));
         
         canvas.FontColor = Colors.Green;
-        canvas.FontSize = 24;
+        canvas.FontSize = clockRadius * 0.25f;
         canvas.Font = Font.DefaultBold;
 
         for (int hour = 1; hour < 13; hour++)
         {
             double angle = (hour * 30 - 90) * Math.PI / 180;
 
-           
-            var numberRadius = clockRadius + 10; 
-            var x = 180 + numberRadius * Math.Cos(angle);
-            var y = 180 + numberRadius * Math.Sin(angle);
+            var numberRadius = clockRadius * 1.1f; 
+            var x = (clockRadius * 1.8f) + numberRadius * Math.Cos(angle);
+            var y = (clockRadius * 1.8f) + numberRadius * Math.Sin(angle);
             
-            canvas.DrawString(hour.ToString(), (float)x, (float)y, 40, 40, HorizontalAlignment.Center, VerticalAlignment.Center);
+            canvas.DrawString(hour.ToString(), (float)x, (float)y, clockRadius*0.4f, clockRadius * 0.4f, HorizontalAlignment.Center, VerticalAlignment.Center);
         }
 
-        canvas.StrokeSize = 5;
+        canvas.StrokeSize = (int)(clockRadius * 0.05);
         for (int dot = 0; dot < 12; dot++)
         {
             double angle = (dot * 30 - 90) * Math.PI / 180;
 
-            var dotRadius = clockRadius + 38;
-            var x = 200 + dotRadius * Math.Cos(angle);
-            var y = 200 + dotRadius * Math.Sin(angle);
+            var dotRadius = clockRadius * 1.38;
+            var x = clockRadius * 2 + dotRadius * Math.Cos(angle);
+            var y = clockRadius * 2 + dotRadius * Math.Sin(angle);
 
-            var x2 = 200 + (dotRadius-8) * Math.Cos(angle);
-            var y2 = 200 + (dotRadius-8) * Math.Sin(angle);
+            var x2 = clockRadius * 2 + (dotRadius - clockRadius * 0.08) * Math.Cos(angle);
+            var y2 = clockRadius * 2 + (dotRadius - clockRadius * 0.08) * Math.Sin(angle);
 
             canvas.DrawLine((float)x, (float)y, (float)x2, (float)y2);
             //canvas.DrawCircle((float)x, (float)y, 0.1f);
         }
 
-        canvas.StrokeSize = 4;
+        canvas.StrokeSize = (int)(clockRadius * 0.04);
         for (int dot = 0; dot < 60; dot++)
         {
             double angle = (dot * 6 - 90) * Math.PI / 180;
 
-            var dotRadius = clockRadius + 38;
-            var x = 200 + dotRadius * Math.Cos(angle);
-            var y = 200 + dotRadius * Math.Sin(angle);
+            var dotRadius = clockRadius * 1.38;
+            var x = clockRadius * 2 + dotRadius * Math.Cos(angle);
+            var y = clockRadius * 2 + dotRadius * Math.Sin(angle);
 
-            var x2 = 200 + (dotRadius - 6) * Math.Cos(angle);
-            var y2 = 200 + (dotRadius - 6) * Math.Sin(angle);
+            var x2 = clockRadius * 2 + (dotRadius - clockRadius*0.06) * Math.Cos(angle);
+            var y2 = clockRadius * 2 + (dotRadius - clockRadius * 0.06) * Math.Sin(angle);
 
             canvas.DrawLine((float)x, (float)y, (float)x2, (float)y2);
             //canvas.DrawCircle((float)x, (float)y, 0.1f);
         }
 
         canvas.FillColor = Colors.Green;
-        canvas.FillCircle(clockCenterPoint, 6);
+        canvas.FillCircle(clockCenterPoint, (int)(clockRadius * 0.06));
 
-        canvas.StrokeSize = 4;
+        canvas.StrokeSize = (int)(clockRadius * 0.04);
         var hourPoint = GetHourHand(curTime, clockRadius, clockCenterPoint);
         canvas.DrawLine(clockCenterPoint, hourPoint);
-
 
         var minutePoint = GetMinuteHand(curTime, clockRadius, clockCenterPoint);
         canvas.DrawLine(clockCenterPoint, minutePoint);

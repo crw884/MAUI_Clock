@@ -9,27 +9,11 @@
     <ContentPage.Resources>
         <drawable:ClockDrawable x:Key="clockDrawable"/>
     </ContentPage.Resources>
-
-    <VerticalStackLayout VerticalOptions="Center" HorizontalOptions="Center">
-        
-        <Label Text="0_0" TextColor="Green" FontSize="Large" FontFamily="Courier new" 
-               VerticalOptions="Center"
-               HorizontalOptions="Center"
-               Margin="0,30,0,0"/>
-        
-        <HorizontalStackLayout>
-            <Image Source="bat.png"/>
-
-            <GraphicsView Drawable="{StaticResource clockDrawable}"
-                x:Name="ClockGraphicsView"
-                HeightRequest="400"
-                WidthRequest="400">
-            </GraphicsView>
-
-            <Image Source="bat.png"/>
-        </HorizontalStackLayout>
-        
-    </VerticalStackLayout>
     
 
+    <GraphicsView Drawable="{StaticResource clockDrawable}"
+        x:Name="ClockGraphicsView"
+        HorizontalOptions="Fill"
+        VerticalOptions="Fill">
+    </GraphicsView>
 </ContentPage>

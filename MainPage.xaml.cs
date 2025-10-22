@@ -13,6 +13,7 @@ namespace Clock
             var timer = new System.Timers.Timer(1000);
             timer.Elapsed += new ElapsedEventHandler(RedrawClock);
             timer.Start();
+            
         }
 
         public void RedrawClock(object source, ElapsedEventArgs e)

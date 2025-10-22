@@ -13,10 +13,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{1FC0BA96-15A1-4225-8EA7-C0A84A5A9C02}|Clock.csproj|c:\\users\\v\\source\\repos\\clock\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{1FC0BA96-15A1-4225-8EA7-C0A84A5A9C02}|Clock.csproj|solutionrelative:mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1FC0BA96-15A1-4225-8EA7-C0A84A5A9C02}|Clock.csproj|c:\\users\\v\\source\\repos\\clock\\globalxmlns.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1FC0BA96-15A1-4225-8EA7-C0A84A5A9C02}|Clock.csproj|solutionrelative:globalxmlns.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,7 +22,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Bookmark",
@@ -38,25 +34,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "GlobalXmlns.cs",
-              "DocumentMoniker": "C:\\Users\\V\\source\\repos\\Clock\\GlobalXmlns.cs",
-              "RelativeDocumentMoniker": "GlobalXmlns.cs",
-              "ToolTip": "C:\\Users\\V\\source\\repos\\Clock\\GlobalXmlns.cs",
-              "RelativeToolTip": "GlobalXmlns.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-14T17:31:00.818Z"
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 0,
               "Title": "ClockDrawable.cs",
               "DocumentMoniker": "C:\\Users\\V\\source\\repos\\Clock\\Drawables\\ClockDrawable.cs",
               "RelativeDocumentMoniker": "Drawables\\ClockDrawable.cs",
               "ToolTip": "C:\\Users\\V\\source\\repos\\Clock\\Drawables\\ClockDrawable.cs",
               "RelativeToolTip": "Drawables\\ClockDrawable.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAeAAAAAAAAAA==",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwA4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-14T17:18:30.86Z",
               "EditorCaption": ""
@@ -69,7 +53,7 @@
               "RelativeDocumentMoniker": "MainPage.xaml.cs",
               "ToolTip": "C:\\Users\\V\\source\\repos\\Clock\\MainPage.xaml.cs",
               "RelativeToolTip": "MainPage.xaml.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAAwBAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAA2AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-14T17:08:39.423Z",
               "EditorCaption": ""
@@ -82,7 +66,7 @@
               "RelativeDocumentMoniker": "MainPage.xaml",
               "ToolTip": "C:\\Users\\V\\source\\repos\\Clock\\MainPage.xaml",
               "RelativeToolTip": "MainPage.xaml",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAABMAAAAfAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAiAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2025-10-14T17:07:59.221Z",
               "EditorCaption": ""
